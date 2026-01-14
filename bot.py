@@ -1,7 +1,7 @@
 import telebot
 import subprocess
 import os
-TOKEN = "8485825157:AAHrwuq5tQfmuJeHkuWHAq5qDmFw4YH"
+TOKEN = os.getenv("BOT_TOKEN")
 
 bot = telebot.TeleBot(TOKEN)
 
